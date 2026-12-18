@@ -1,8 +1,8 @@
 class OpenPrs < Formula
   desc "TUI + CLI dashboard for all open PRs across a GitHub org"
   homepage "https://github.com/logfoxai/open-prs"
-  url "https://github.com/logfoxai/open-prs/archive/refs/tags/v0.10.9.tar.gz"
-  sha256 "7ec1e7e1b7b6a660471136e7933f933381f33c0b88a90b4f6e1e47108ee9e49c"
+  url "https://github.com/logfoxai/open-prs/archive/refs/tags/v0.10.10.tar.gz"
+  sha256 "50403b48a2a7a4c9932b57d4740bf5325bee64d42b64a8218021621087070b25"
   license "MIT"
 
   depends_on "python@3.11"
